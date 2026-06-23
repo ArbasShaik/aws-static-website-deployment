@@ -6,7 +6,7 @@ sudo tee /var/wwww/html/index.html > /dev/null <<'EOF'
     <title>Static Website</title>
 </head>
 <body>
-<h2>Website is now live </h2>
+<h2>Website Successfully Deployed!</h2>
 </body>
 </html>
 EOF
