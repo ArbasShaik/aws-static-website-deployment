@@ -138,6 +138,9 @@ Website Successfully Deployed!
 ---
 
 ## Outcome
+<img width="1007" height="385" alt="Screenshot 2026-06-22 121208" src="https://github.com/user-attachments/assets/fde6b778-db3c-4fb8-bfd0-a59d3beaba1e" />
+
+
 
 - Launched an EC2 instance.
 - Connected securely using SSH.
